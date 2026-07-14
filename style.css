@@ -1,0 +1,1429 @@
+/*=========================================
+    GOOGLE FONT
+=========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+/*=========================================
+    RESET
+=========================================*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+body {
+
+    background: linear-gradient(-45deg,
+            #0f172a,
+            #1e1b4b,
+            #0f766e,
+            #2563eb);
+
+    background-size: 400% 400%;
+
+    animation: bgMove 15s ease infinite;
+
+    color: #fff;
+
+    overflow-x: hidden;
+
+}
+
+
+
+@keyframes bgMove {
+
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+
+}
+
+
+/*=========================================
+SCROLLBAR
+=========================================*/
+
+
+::-webkit-scrollbar {
+
+    width: 10px;
+
+}
+
+
+::-webkit-scrollbar-track {
+
+    background: #09111f;
+
+}
+
+
+::-webkit-scrollbar-thumb {
+
+    background: #38bdf8;
+
+    border-radius: 20px;
+
+}
+
+
+
+
+/*=========================================
+NAVBAR
+=========================================*/
+
+
+.custom-nav {
+
+    background: rgba(255, 255, 255, .08);
+
+    backdrop-filter: blur(18px);
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, .15);
+
+    transition: .4s;
+
+}
+
+
+
+.navbar-brand {
+
+    font-size: 28px;
+
+    letter-spacing: 1px;
+
+}
+
+
+
+.nav-link {
+
+    color: #fff;
+
+    font-weight: 500;
+
+    margin-left: 15px;
+
+    position: relative;
+
+}
+
+
+
+.nav-link:hover {
+
+    color: #38bdf8;
+
+}
+
+
+
+.nav-link::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -5px;
+
+    height: 2px;
+
+    width: 0;
+
+    background: #38bdf8;
+
+    transition: .4s;
+
+}
+
+
+
+.nav-link:hover::after {
+
+    width: 100%;
+
+}
+
+
+
+.active {
+
+    color: #38bdf8 !important;
+
+}
+
+
+
+/*=========================================
+HERO
+=========================================*/
+
+
+.hero {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    padding-top: 80px;
+
+}
+
+
+
+.hero h4 {
+
+    font-size: 22px;
+
+    color: #cbd5e1;
+
+}
+
+
+
+.hero h1 {
+
+    font-size: 70px;
+
+    font-weight: 800;
+
+
+    background: linear-gradient(to right,
+            #38bdf8,
+            #8b5cf6,
+            #06b6d4);
+
+
+    -webkit-background-clip: text;
+
+    color: transparent;
+
+}
+
+
+
+.hero h2 {
+
+    font-size: 35px;
+
+    font-weight: 600;
+
+}
+
+
+
+.hero p {
+
+    font-size: 17px;
+
+    line-height: 30px;
+
+    color: #ddd;
+
+}
+
+
+
+.hero-img {
+
+    width: 420px;
+
+    animation: float 4s ease-in-out infinite;
+
+    filter: drop-shadow(0 0 30px rgba(56, 189, 248, .5));
+
+}
+
+
+
+@keyframes float {
+
+    0% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-20px);
+
+    }
+
+    100% {
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+
+
+/*=========================================
+BUTTON
+=========================================*/
+
+
+.btn-custom {
+
+    background: linear-gradient(45deg,
+            #38bdf8,
+            #8b5cf6);
+
+    border: none;
+
+    padding: 13px 28px;
+
+    border-radius: 50px;
+
+    font-weight: 600;
+
+    color: white;
+
+    transition: .4s;
+
+}
+
+
+
+.btn-custom:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 0 30px #38bdf8;
+
+    color: white;
+
+}
+
+
+
+.btn-outline-light {
+
+    border-radius: 50px;
+
+    padding: 13px 28px;
+
+}
+
+
+
+/*=========================================
+SECTION TITLE
+=========================================*/
+
+
+.section-title {
+
+    text-align: center;
+
+    margin-bottom: 60px;
+
+}
+
+
+
+.section-title h2 {
+
+    font-size: 42px;
+
+    font-weight: 700;
+
+}
+
+
+
+.section-title h2::after {
+
+    content: "";
+
+    display: block;
+
+    width: 80px;
+
+    height: 4px;
+
+    margin: 12px auto;
+
+    background: #38bdf8;
+
+    border-radius: 20px;
+
+}
+
+
+
+/*=========================================
+GLASS CARD
+=========================================*/
+
+
+.glass-card {
+
+    background: rgba(255, 255, 255, .08);
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, .15);
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    transition: .4s;
+
+}
+
+
+
+.glass-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 0 35px rgba(56, 189, 248, .25);
+
+}
+
+/*=========================================
+        FLOATING BACKGROUND
+=========================================*/
+
+
+.bg-animation {
+
+    position: fixed;
+
+    width: 100%;
+
+    height: 100%;
+
+    top: 0;
+
+    left: 0;
+
+    overflow: hidden;
+
+    z-index: -1;
+
+}
+
+
+
+.bg-animation span {
+
+    position: absolute;
+
+    display: block;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, .08);
+
+    bottom: -180px;
+
+    animation: bubble 25s linear infinite;
+
+}
+
+
+
+.bg-animation span:nth-child(1) {
+
+    width: 80px;
+
+    height: 80px;
+
+    left: 8%;
+
+    animation-duration: 20s;
+
+}
+
+
+
+.bg-animation span:nth-child(2) {
+
+    width: 140px;
+
+    height: 140px;
+
+    left: 28%;
+
+    animation-duration: 30s;
+
+}
+
+
+
+.bg-animation span:nth-child(3) {
+
+    width: 60px;
+
+    height: 60px;
+
+    left: 55%;
+
+    animation-duration: 18s;
+
+}
+
+
+
+.bg-animation span:nth-child(4) {
+
+    width: 180px;
+
+    height: 180px;
+
+    left: 75%;
+
+    animation-duration: 28s;
+
+}
+
+
+
+.bg-animation span:nth-child(5) {
+
+    width: 100px;
+
+    height: 100px;
+
+    left: 90%;
+
+    animation-duration: 23s;
+
+}
+
+
+
+@keyframes bubble {
+
+
+    0% {
+
+        transform: translateY(0) rotate(0deg);
+
+        opacity: .2;
+
+    }
+
+
+    50% {
+
+        opacity: .6;
+
+    }
+
+
+    100% {
+
+        transform: translateY(-1200px) rotate(360deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+
+
+
+/*=========================================
+        SKILL CARD
+=========================================*/
+
+
+.skill-card {
+
+    background: rgba(255, 255, 255, .08);
+
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, .12);
+
+    border-radius: 20px;
+
+    padding: 35px 20px;
+
+    text-align: center;
+
+    transition: .4s;
+
+    cursor: pointer;
+
+}
+
+
+
+.skill-card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow:
+
+        0 0 30px rgba(56, 189, 248, .35);
+
+}
+
+
+
+.skill-card i {
+
+    font-size: 60px;
+
+    color: #38bdf8;
+
+    margin-bottom: 20px;
+
+    transition: .4s;
+
+}
+
+
+
+.skill-card:hover i {
+
+    transform: scale(1.15) rotate(5deg);
+
+}
+
+
+
+
+
+/*=========================================
+        PROJECT CARD
+=========================================*/
+
+
+.project-card {
+
+    background: rgba(255, 255, 255, .08);
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(255, 255, 255, .15);
+
+    transition: .5s;
+
+}
+
+
+
+.project-card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow:
+
+        0 0 35px rgba(56, 189, 248, .35);
+
+}
+
+
+
+.project-card img {
+
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    transition: .5s;
+
+}
+
+
+
+.project-card:hover img {
+
+    transform: scale(1.08);
+
+}
+
+
+
+.project-body {
+
+    padding: 25px;
+
+}
+
+
+
+.project-body h4 {
+
+    font-weight: 700;
+
+}
+
+
+
+.project-body p {
+
+    color: #ddd;
+
+}
+
+
+
+
+
+.project-btn {
+
+    display: inline-block;
+
+    text-decoration: none;
+
+    color: white;
+
+    background:
+
+        linear-gradient(45deg,
+            #38bdf8,
+            #8b5cf6);
+
+    padding: 10px 20px;
+
+    border-radius: 30px;
+
+    transition: .3s;
+
+}
+
+
+
+.project-btn:hover {
+
+    color: white;
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 0 20px #38bdf8;
+
+}
+
+
+
+
+/*=========================================
+        ACCORDION
+=========================================*/
+
+
+.accordion-item {
+
+    border: none;
+
+    margin-bottom: 15px;
+
+    border-radius: 15px !important;
+
+    overflow: hidden;
+
+}
+
+
+
+.accordion-button {
+
+    background: #1e293b;
+
+    color: white;
+
+    font-weight: 600;
+
+}
+
+
+
+.accordion-button:not(.collapsed) {
+
+    background: #2563eb;
+
+    color: white;
+
+}
+
+
+
+.accordion-button:focus {
+
+    box-shadow: none;
+
+}
+
+
+
+.accordion-body {
+
+    background: #172554;
+
+    color: #ddd;
+
+}
+
+
+
+
+
+/*=========================================
+        PROGRESS BAR
+=========================================*/
+
+
+.progress {
+
+    height: 12px;
+
+    background: #243447;
+
+    border-radius: 50px;
+
+}
+
+
+
+.progress-bar {
+
+    background:
+
+        linear-gradient(90deg,
+            #38bdf8,
+            #8b5cf6);
+
+    border-radius: 50px;
+
+}
+
+
+
+
+/*=========================================
+        SOCIAL BUTTON
+=========================================*/
+
+
+.social-btn {
+
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    width: 60px;
+
+    height: 60px;
+
+    border-radius: 50%;
+
+    margin: 10px;
+
+    background: rgba(255, 255, 255, .08);
+
+    color: white;
+
+    font-size: 26px;
+
+    text-decoration: none;
+
+    transition: .4s;
+
+}
+
+
+
+.social-btn:hover {
+
+    background: #38bdf8;
+
+    color: white;
+
+    transform:
+
+        translateY(-8px) rotate(8deg);
+
+    box-shadow:
+
+        0 0 30px rgba(56, 189, 248, .5);
+
+}
+
+
+
+
+/*=========================================
+        FOOTER
+=========================================*/
+
+
+footer {
+
+    padding: 30px 0;
+
+    text-align: center;
+
+    background: rgba(0, 0, 0, .25);
+
+    margin-top: 80px;
+
+}
+
+
+
+footer p {
+
+    color: #ddd;
+
+    margin: 0;
+
+}
+
+
+
+
+/*=========================================
+        BACK TO TOP
+=========================================*/
+
+
+#topBtn {
+
+    position: fixed;
+
+    right: 25px;
+
+    bottom: 25px;
+
+    width: 55px;
+
+    height: 55px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #38bdf8;
+
+    color: white;
+
+    font-size: 24px;
+
+    display: none;
+
+    z-index: 999;
+
+    transition: .4s;
+
+}
+
+
+
+#topBtn:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+
+        0 0 25px #38bdf8;
+
+}
+
+/*=========================================
+        CONTACT SECTION
+=========================================*/
+
+
+.contact-box {
+
+    background: rgba(255, 255, 255, .08);
+
+    backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255, 255, 255, .15);
+
+    border-radius: 20px;
+
+    padding: 40px;
+
+    transition: .4s;
+
+}
+
+
+
+.contact-box:hover {
+
+    box-shadow:
+
+        0 0 35px rgba(56, 189, 248, .25);
+
+    transform: translateY(-5px);
+
+}
+
+
+
+
+/*=========================================
+        FORM STYLE
+=========================================*/
+
+
+.form-control {
+
+    background: rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.18);
+
+    color:#fff !important;
+
+    border-radius:12px;
+
+    padding:14px;
+
+}
+
+
+.form-control:focus {
+
+    background:rgba(255,255,255,.12);
+
+    color:#fff !important;
+
+    border-color:#38bdf8;
+
+    box-shadow:0 0 15px rgba(56,189,248,.35);
+
+}
+
+
+
+.form-control::placeholder {
+
+    color: #cbd5e1;
+
+}
+
+
+
+label {
+
+    color: white;
+
+    font-weight: 500;
+
+    margin-bottom: 8px;
+
+}
+
+
+
+textarea {
+
+    resize: none;
+
+}
+
+
+
+
+
+/*=========================================
+        IMAGE EFFECT
+=========================================*/
+
+
+img {
+
+    max-width: 100%;
+
+}
+
+
+
+.hero-img:hover {
+
+    transform: scale(1.05);
+
+    transition: .5s;
+
+}
+
+
+
+
+
+/*=========================================
+        EXTRA ANIMATION
+=========================================*/
+
+
+.fade-up {
+
+    animation: fadeUp .8s ease;
+
+}
+
+
+
+@keyframes fadeUp {
+
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+
+    }
+
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+
+}
+
+
+
+
+/*=========================================
+        SHINE EFFECT
+=========================================*/
+
+
+.glass-card,
+.skill-card,
+.project-card,
+.contact-box {
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+
+
+.glass-card::before,
+.skill-card::before,
+.project-card::before,
+.contact-box::before {
+
+
+    content: "";
+
+    position: absolute;
+
+    top: -100%;
+
+    left: -100%;
+
+    width: 220%;
+
+    height: 220%;
+
+
+    background:
+
+        linear-gradient(45deg,
+            transparent,
+            rgba(255, 255, 255, .15),
+            transparent);
+
+
+    transform: rotate(25deg);
+
+    transition: .8s;
+
+}
+
+
+
+.glass-card:hover::before,
+.skill-card:hover::before,
+.project-card:hover::before,
+.contact-box:hover::before {
+
+
+    left: 100%;
+
+    top: 100%;
+
+
+}
+
+
+
+
+
+/*=========================================
+        TEXT SELECTION
+=========================================*/
+
+
+::selection {
+
+    background: #38bdf8;
+
+    color: white;
+
+}
+
+
+
+
+
+/*=========================================
+        MOBILE RESPONSIVE
+=========================================*/
+
+
+@media(max-width:992px) {
+
+
+    .hero {
+
+        text-align: center;
+
+        padding-top: 120px;
+
+    }
+
+
+
+    .hero h1 {
+
+        font-size: 52px;
+
+    }
+
+
+
+    .hero h2 {
+
+        font-size: 28px;
+
+    }
+
+
+
+    .hero-img {
+
+        width: 320px;
+
+        margin-top: 40px;
+
+    }
+
+
+
+    .section-title h2 {
+
+        font-size: 34px;
+
+    }
+
+
+
+}
+
+
+
+
+@media(max-width:768px) {
+
+
+
+    .nav-link {
+
+        text-align: center;
+
+        margin: 10px 0;
+
+    }
+
+
+
+    .hero h1 {
+
+        font-size: 42px;
+
+    }
+
+
+
+    .hero h2 {
+
+        font-size: 24px;
+
+    }
+
+
+
+    .hero p {
+
+        font-size: 15px;
+
+    }
+
+
+
+    .hero-img {
+
+        width: 260px;
+
+    }
+
+
+
+    .contact-box {
+
+        padding: 25px;
+
+    }
+
+
+
+    .skill-card {
+
+        margin-bottom: 20px;
+
+    }
+
+
+
+}
+
+
+
+
+@media(max-width:576px) {
+
+
+
+    .hero h1 {
+
+        font-size: 34px;
+
+    }
+
+
+
+    .hero h2 {
+
+        font-size: 20px;
+
+    }
+
+
+
+    .hero h4 {
+
+        font-size: 18px;
+
+    }
+
+
+
+    .btn-custom,
+    .btn-outline-light {
+
+        width: 100%;
+
+        margin-bottom: 15px;
+
+    }
+
+
+
+    .hero-img {
+
+        width: 220px;
+
+    }
+
+
+
+    .section-title h2 {
+
+        font-size: 30px;
+
+    }
+
+
+
+    .project-card img {
+
+        height: 190px;
+
+    }
+
+
+
+    .social-btn {
+
+        width: 50px;
+
+        height: 50px;
+
+        font-size: 22px;
+
+    }
+
+
+
+    #clock {
+
+        font-size: 22px;
+
+    }
+
+
+}
+
+
+
+
+/*=========================================
+        END OF STYLE.CSS
+=========================================*/
